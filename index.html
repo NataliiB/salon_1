@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="de"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Schönheit mit französischer Seele | Provence Hair Salon</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Hanken+Grotesk:wght@300;400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@100..900&family=Hanken+Grotesk:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#b2cdbb",
+                        "on-secondary-fixed": "#1c1c18",
+                        "on-tertiary-fixed": "#082014",
+                        "outline": "#7a757e",
+                        "surface-container-low": "#fbf2e8",
+                        "surface-bright": "#fff8f3",
+                        "on-surface-variant": "#49454d",
+                        "primary-fixed-dim": "#d1bfed",
+                        "primary-fixed": "#ebdcff",
+                        "outline-variant": "#cbc4ce",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#54466d",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#211438",
+                        "inverse-primary": "#d1bfed",
+                        "on-tertiary-fixed-variant": "#344c3e",
+                        "secondary": "#5f5e5a",
+                        "secondary_dark": "#393938",
+                        "surface-tint": "#665780",
+                        "on-primary-fixed-variant": "#4e4067",
+                        "surface-container-high": "#f0e7dd",
+                        "primary": "#665780",
+                        "inverse-on-surface": "#f8efe5",
+                        "on-secondary-fixed-variant": "#474743",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#343029",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#c8b6e4",
+                        "tertiary": "#4c6455",
+                        "surface-container": "#f6ece3",
+                        "on-surface": "#1f1b15",
+                        "tertiary-container": "#aac4b2",
+                        "surface": "#fff8f3",
+                        "secondary-fixed-dim": "#c9c6c1",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#e5e2dc",
+                        "secondary-container": "#e5e2dc",
+                        "on-secondary-container": "#656460",
+                        "tertiary-fixed": "#cee9d6",
+                        "surface-container-highest": "#eae1d7",
+                        "on-tertiary-container": "#3a5244",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "background": "#fff8f3",
+                        "surface-dim": "#e1d9cf",
+                        "on-background": "#1f1b15",
+                        "surface-variant": "#eae1d7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Bodoni Moda"],
+                        "headline-md": ["Bodoni Moda"],
+                        "headline-sm": ["Bodoni Moda"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "display-lg": ["Bodoni Moda"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+    }
+    /* Оновлений стиль для майже прозорої шапки з ефектом матового скла */
+    .glass-nav {
+        background: rgba(255, 248, 243, 0.45); /* Легкий прозорий відтінок */
+        backdrop-filter: blur(16px) saturate(180%); /* Глибоке розмиття та насиченість */
+        -webkit-backdrop-filter: blur(16px) saturate(180%);
+    }
+    .botanical-divider {
+        height: 1px;
+        background: linear-gradient(90deg, transparent, #cbc4ce, transparent);
+        width: 100%;
+        margin: 4rem 0;
+        position: relative;
+    }
+    .botanical-divider::after {
+        content: '✿';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: #fff8f3;
+        padding: 0 1rem;
+        color: #665780;
+        font-size: 1.2rem;
+    }
+    .floating-card {
+        box-shadow: 0 10px 30px -10px rgba(102, 87, 128, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .floating-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px -15px rgba(102, 87, 128, 0.15);
+    }
+    .dotted-leader {
+        flex-grow: 1;
+        border-bottom: 1px dotted #cbc4ce;
+        margin: 0 12px 6px;
+    }
+</style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-outline-variant/20 transition-all duration-300">
+  <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-3 max-w-container-max mx-auto">
+    
+    <!-- Контейнер для логотипу -->
+    <div class="flex items-center gap-4 py-1">
+      <img alt="Provence Hair Salon Logo" class="h-12 md:h-16 w-auto object-contain drop-shadow-sm transition-all duration-300" src="./logo.png"/>
+    </div>
+    
+    <!-- Desktop Links (без окремого овального фону) -->
+    <div class="hidden md:flex items-center gap-8">
+      <a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-0.5" href="#philosophie">Philosophie</a>
+      <a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300" href="#leistungen">Leistungen</a>
+      <a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300" href="#atelier">Atelier</a>
+      <a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300" href="#team">Team</a>
+      <a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300" href="#kontakt">Kontakt</a>
+    </div>
+
+    <!-- Кнопка запису -->
+    <button class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-label-caps text-label-caps hover:bg-primary-container hover:text-on-primary-container shadow-md transition-all active:scale-95">
+      Termin buchen
+    </button>
+  </div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center scale-105 animate-[subtle-zoom_20s_infinite_alternate]" style="background-image: url('./5c084f85-86e3-47a3-96a3-e6fa73ec3b92.jfif')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl animate-fade-in-up">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6">
+                    Schönheit mit <br/><span class="italic font-light">französischer Seele</span>
+</h1>
+<p class="font-body-lg text-body-lg text-secondary_dark mb-10 max-w-lg">
+                    Ein exklusives Friseurerlebnis inspiriert von der zeitlosen Eleganz Frankreichs. Entdecken Sie die Kunst der Präsizion in unserem provenzalischen Refugium.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-xl font-label-caps text-label-caps shadow-lg hover:shadow-primary/20 transition-all">
+                        Termin buchen
+                    </button>
+<button class="border border-primary text-primary px-10 py-4 rounded-xl font-label-caps text-label-caps hover:bg-primary/5 transition-all">
+                        Unsere Leistungen
+                    </button>
+</div>
+</div>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="philosophie">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-5 relative group">
+<div class="absolute -inset-4 border border-outline-variant/30 -z-10 group-hover:inset-0 transition-all duration-700"></div>
+<img class="w-full aspect-[4/5] object-cover rounded shadow-2xl" data-alt="A sophisticated editorial portrait of a skilled hair stylist in a bright, sun-drenched atelier. The background features soft linen textures and lavender sprigs. The lighting is high-key and romantic, echoing a French luxury aesthetic with a palette of warm ivory and soft lavender tones." src="./Gemini_Generated_Image_8f8akv8f8akv8f8a.png"/>
+</div>
+<div class="lg:col-span-6 lg:offset-1 mt-12 lg:mt-0">
+<span class="font-label-caps text-label-caps text-primary mb-4 block">Handwerkskunst & Leidenschaft</span>
+<h2 class="font-headline-md text-headline-md mb-8">Story of craftsmanship and beauty</h2>
+<div class="space-y-6 text-secondary font-body-md text-body-md leading-relaxed">
+<p>In unserem Atelier vereinen wir deutsche Präzision mit dem Charme Südfrankreichs. Jedes Haar erzählt eine Geschichte, und wir sind hier, um sie mit Poesie und technischer Exzellenz zu vollenden.</p>
+<p>Unsere Philosophie basiert auf der natürlichen Schönheit des Individuums. Inspiriert von den Düften der Provence und dem Pariser Chic kreieren wir Looks, die nicht nur zeitgemäß sind, sondern Ihre Persönlichkeit zum Strahlen bringen.</p>
+</div>
+<div class="mt-10 italic font-display-lg text-primary text-2xl">
+                    "Präzision trifft Poesie."
+                </div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap bg-surface-container-low overflow-hidden" id="leistungen">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md mb-4 text-on-surface">Exklusive Dienstleistungen</h2>
+<p class="font-label-caps text-label-caps text-secondary tracking-widest">INDIVIDUALITÄT IN JEDEM DETAIL</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="bg-surface p-8 floating-card rounded-xl border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="content_cut">content_cut</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Damenhaarschnitt</h3>
+<p class="text-secondary text-body-md mb-8">Individuelle Beratung, Verwöhnwäsche und ein Schnitt, der Ihre Gesichtsform perfekt unterstreicht.</p>
+</div>
+<div class="flex items-center">
+<span class="font-label-caps text-label-caps">AB</span>
+<div class="dotted-leader"></div>
+<span class="font-label-caps text-label-caps">75€</span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface p-8 floating-card rounded-xl border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="palette">palette</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Balayage & Coloration</h3>
+<p class="text-secondary text-body-md mb-8">Sanfte Übergänge wie von der Sonne geküsst. Wir nutzen premium Farben für Brillanz und Schutz.</p>
+</div>
+<div class="flex items-center">
+<span class="font-label-caps text-label-caps">AB</span>
+<div class="dotted-leader"></div>
+<span class="font-label-caps text-label-caps">140€</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface p-8 floating-card rounded-xl border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="brush">brush</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Professional Styling</h3>
+<p class="text-secondary text-body-md mb-8">Vom lässigen Beach-Wave-Look bis zur eleganten Hochsteckfrisur für besondere Momente.</p>
+</div>
+<div class="flex items-center">
+<span class="font-label-caps text-label-caps">AB</span>
+<div class="dotted-leader"></div>
+<span class="font-label-caps text-label-caps">55€</span>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface p-8 floating-card rounded-xl border border-outline-variant/20 flex flex-col justify-between lg:col-start-1 lg:col-end-2">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="favorite">favorite</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Pflegebehandlungen</h3>
+<p class="text-secondary text-body-md mb-8">Tiefenwirksame Masken und Kopfmassagen für gesunde Vitalität und traumhaften Glanz.</p>
+</div>
+<div class="flex items-center">
+<span class="font-label-caps text-label-caps">AB</span>
+<div class="dotted-leader"></div>
+<span class="font-label-caps text-label-caps">30€</span>
+</div>
+</div>
+<!-- Service 5 -->
+<div class="bg-surface p-8 floating-card rounded-xl border border-outline-variant/20 flex flex-col justify-between lg:col-span-2">
+<div class="flex flex-col md:flex-row gap-8">
+<div class="flex-1">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="celebration">celebration</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Hochzeiten & Events</h3>
+<p class="text-secondary text-body-md mb-8">Das exklusive Rundum-Sorglos-Paket für Ihren schönsten Tag. Inklusive Probe-Styling und Make-up Service.</p>
+</div>
+<div class="hidden md:block w-48 h-full bg-surface-container-highest rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="A close-up shot of an elegant bridal hairstyle with delicate white flowers woven into soft waves. Warm afternoon sunlight catches the highlights of the hair. The image reflects high-end luxury and romantic Provence aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo7CKt6S_4yoz-3b9Def1AAW6IgKiP1_YZDKAA_CdMyObvIdE_qw8m5T_Yj_v1vxZP7NR6R4rnuqch_93ID6QjlkgXEWwK-FQCIjxUx9o_YZJxbLDnSLO7cGOsup9tMVQNgjFgYpnaryn9QknAsOAVTrHNpfkTKNyhxgchriluVrDPJvkTf8DCz_GDV_3HtMSJpdzNaNSg4YHpowg3x9sRwKwBbOcenJeXC2cGV2GIbV-DdaUh5gMTwg"/>
+</div>
+</div>
+<div class="flex items-center">
+<span class="font-label-caps text-label-caps">PAKETE</span>
+<div class="dotted-leader"></div>
+<span class="font-label-caps text-label-caps">AUF ANFRAGE</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Atmosphere Gallery -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="atelier">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="font-headline-md text-headline-md">Salon Atmosphäre</h2>
+<p class="text-secondary font-body-md">Ein Ort zum Verweilen und Genießen.</p>
+</div>
+<div class="h-px bg-outline-variant/30 flex-grow mx-8 hidden md:block"></div>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-gutter space-y-gutter">
+<div class="relative overflow-hidden group rounded-lg">
+<img class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="Interior design of a luxury hair salon. Minimalist gold-framed mirrors, warm ivory walls, and a large bouquet of fresh lavender on a marble table. The atmosphere is calm and airy with soft natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtA9sDCzi1_2z2rtrpUZF58LYeKmJNGklbQ1kXjWe90kwA9EEUd3hv2MJbcqsJN3d-sBmPWzOVogaQQIivUwHVj78ABiBON5aqm0KpjCw0lnja6mA_U7ojm0lwmLkmuqu3UUhm8mwJlDXU4aPpsztVt_wDBFRpswOSt5t_e2X3MlIDiWTVXetrZAfKdF34WWaV1buBucjPJkP-0bwGbXFMgk_8KGNCBJOCfnajeotf5zPu5CsVBvIfhw"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+</div>
+<div class="relative overflow-hidden group rounded-lg">
+<img class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="Detailed shot of high-end glass bottles containing organic hair care oils. The labels are minimalist and elegant. Reflections of sunlight dance on the glass surfaces in a bright, clean atelier setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXj8opNYalsegEGF2JgbgguCZXEHlFPz1Dn9UGtAFnx8N_ElFtmsA0h3iIHrt50J6acQs6A-CRH5nBl5JxIemV-qjCih2kW2Fr1996TDOSrDl2rA15p_q7YnIA6q6x80jw9z2xKGdC7xOR3oEzvOOjS7i3mHFN9WKRg5nb6Fzy5MKrZsSLMQMRIrrTdScBuUeALJr4S5jI0qJKlHlK8uu0E-qYQsw-ySrSJgc4iRLwar8kNMcxQ9BHqQ"/>
+</div>
+<div class="relative overflow-hidden group rounded-lg">
+<img class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="A sun-drenched waiting area in a French boutique salon. Soft white linen chairs, an antique wooden side table with art monographs, and a view through a window onto a garden." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFbmL3u2dJulP8syY0wZ-iE6k8ajrZUxlxdG5PkEJI08lr-n_vTti6HSX2EP3vY1XcZrv2qsrk-KX2j3RZySw41lce1oJ3kml-1LUDr-b522CVh5VZKfZhWdWYL8FBu87JloQxvxCeUnEBU_v92HB1VCI7rbJIm7FVBy6YaS0c4RbSaV3mnhdfE0zm9KR2Q2OiBZW6xjd5xjKdlnikAncwoRVNzdaBZSRFD9Eu8_FenOGxKf1Lgz5CyA"/>
+</div>
+<div class="relative overflow-hidden group rounded-lg">
+<img class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="Macro shot of a lavender sprig lying on a crisp white towel. Soft focus background of a high-end salon station. Minimalist, clean, and luxurious mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJUho9eRJuehAgVCsvhNTr2LXD69ViB2e1m1YuAV1sy4gfru-bmKAtWFaZqWNKNOIAvJKXt00pvkOWxbBQha-biBej4iKidCWZz_VrAvH-_mGoco5Mwo_Jc58BbpdNip2HQ5E-jAcm3qszkjQzKf_4zK5cunJ_bcabUgOGTPIDEGh4NqyhAK8GMO7XxgPcMAeopjEG45T2mDSxwRSULD3fOcVt24lxJtMGAo-1j-1KM0UEYkjJuTN3wQ"/>
+</div>
+<div class="relative overflow-hidden group rounded-lg">
+<img class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="Artistic reflection in a large circular mirror showing the depth of a bright, modern hair salon. Warm wooden floors and hanging plants create a natural, organic luxury feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSuqMR3Qvmf3rO_HTx_m7xxUxOeORWEX5X8wbjlrvdDz0At6xe0pwJJCK-Wr8M7bUI3PSqP0Fx7QZXrFm3sWi81JswKsDNuVHwfdz2mBSGkRyX-taKkQ2LTZABdEf3z72f58hAeiHppjNpNNmWC5Mtc8nnm26bBU0Muhp-1G24aFRM5xnHWxNoMQrjwCwtAkTU40YgmSZeGYSjnUjDJioQp_XDaENEz5hJ_7Y5Tb2PqIpG2Bo07Dupgg"/>
+</div>
+<div class="relative overflow-hidden group rounded-lg">
+<img class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="Close-up of a professional stylist's hands gently working with golden blonde hair. The lighting is soft and flattering, emphasizing texture and health." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyKOWo1o-AeW6A_NdiNvIc6wXJj9clfwHDZ_EEjV879-xYfmvL-Ya6CZ43Zs9lU4z_JjBBJoda26_RIKIuYUjXIzg7igWnN9sxnCvKDnwyGYpKe2tiNY-qolMWGTYjuARwNaB-BmBEqBSO24kuLT5ONxQJqQROEjzosUm75X5zY-v9UuvqEkhOLtcnAFVFQbLG6BCi-u_OkAUi2SbQ5LzFervFjoHM2dw0uCRrOaKaRStq14al62YLiw"/>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-variant/30">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<h4 class="font-headline-sm text-headline-sm mb-3">Professional expertise</h4>
+<p class="text-secondary text-body-md">Jahrelange Erfahrung und kontinuierliche Weiterbildung in Paris und London.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4" data-icon="eco">eco</span>
+<h4 class="font-headline-sm text-headline-sm mb-3">Premium products</h4>
+<p class="text-secondary text-body-md">Wir verwenden ausschließlich ökologisch zertifizierte High-End Pflegeprodukte.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4" data-icon="chat_bubble">chat_bubble</span>
+<h4 class="font-headline-sm text-headline-sm mb-3">Individual consultation</h4>
+<p class="text-secondary text-body-md">Zeit für Sie und Ihre Wünsche steht bei jedem Besuch im Mittelpunkt.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4" data-icon="spa">spa</span>
+<h4 class="font-headline-sm text-headline-sm mb-3">Relaxing experience</h4>
+<p class="text-secondary text-body-md">Kommen Sie zur Ruhe in einem Ambiente, das alle Sinne sanft berührt.</p>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-primary tracking-widest block mb-4">STIMMEN UNSERER GÄSTE</span>
+<div class="botanical-divider"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 italic font-headline-sm text-headline-sm text-on-surface">
+<div class="relative pl-12 border-l border-primary/20">
+<span class="absolute left-0 top-0 text-6xl text-primary/10 font-serif">“</span>
+<p class="mb-6">Ein Besuch hier ist wie ein Kurzurlaub in der Provence. Ich habe noch nie jemanden gefunden, der Balayage so perfekt beherrscht.</p>
+<cite class="not-italic font-label-caps text-label-caps text-secondary">— ELENA W., KÖLN</cite>
+</div>
+<div class="relative pl-12 border-l border-primary/20">
+<span class="absolute left-0 top-0 text-6xl text-primary/10 font-serif">“</span>
+<p class="mb-6">Absolute Professionalität gepaart mit einer herzlichen Atmosphäre. Meine Haare haben sich noch nie so gesund angefühlt.</p>
+<cite class="not-italic font-label-caps text-label-caps text-secondary">— MARCUS T., DÜSSELDORF</cite>
+</div>
+</div>
+</section>
+<!-- Booking CTA -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-primary-container relative overflow-hidden">
+<!-- Abstract Botanical Background Shapes -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-surface/10 rounded-xl blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-primary/20 rounded-xl blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+<div class="max-w-container-max mx-auto text-center relative z-10">
+<div class="flex justify-center mb-8">
+<span class="material-symbols-outlined text-on-primary-container text-6xl opacity-40" data-icon="yard">yard</span>
+</div>
+<h2 class="font-display-lg-mobile md:font-headline-md text-on-primary-container mb-6">Bereit für Ihren neuen Look?</h2>
+<p class="font-body-lg text-on-primary-container/80 max-w-xl mx-auto mb-10">
+                Sichern Sie sich Ihren exklusiven Termin in unserem Atelier. Wir freuen uns darauf, Sie zu verwöhnen.
+            </p>
+<button class="bg-[#D4AF37] text-white px-12 py-5 rounded-xl font-label-caps text-label-caps shadow-2xl hover:bg-[#C5A028] transition-all hover:-translate-y-1">
+                JETZT TERMIN BUCHEN
+            </button>
+<div class="mt-8 flex justify-center gap-4 text-on-primary-container/60">
+<span class="material-symbols-outlined" data-icon="phone">phone</span>
+<span class="font-label-caps text-label-caps">+49 (0) 123 456 789</span>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant/20 pt-section-gap pb-12">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter mb-20">
+<div class="md:col-span-2">
+<div class="font-headline-md text-headline-md italic text-primary mb-6">Schönheit mit französischer Seele</div>
+<p class="text-on-surface-variant font-body-md max-w-md mb-8">Präzision trifft Poesie. Ihr Rückzugsort für exklusive Haarkunst und ganzheitliches Wohlbefinden.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="public">public</span>
+</a>
+<a class="w-10 h-10 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="alternate_email">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-label-caps text-label-caps text-on-surface mb-6">Navigation</h5>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-tertiary transition-all" href="#philosophie">Philosophie</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary transition-all" href="#leistungen">Leistungen</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary transition-all" href="#atelier">Atelier</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary transition-all" href="#kontakt">Kontakt</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-caps text-label-caps text-on-surface mb-6">Informationen</h5>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-tertiary transition-all" href="#">Impressum</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary transition-all" href="#">Datenschutz</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary transition-all" href="#">AGB</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary transition-all" href="#">Presse</a></li>
+</ul>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pt-8 border-t border-outline-variant/10 text-center">
+<p class="text-on-surface-variant font-label-caps text-label-caps opacity-60">© 2024 Schönheit mit französischer Seele. Präzision trifft Poesie.</p>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'shadow-sm');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.add('py-4');
+                nav.classList.remove('py-2', 'shadow-sm');
+            }
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.floating-card').forEach(el => observer.observe(el));
+    </script>
+<style>
+        @keyframes subtle-zoom {
+            0% { transform: scale(1.0); }
+            100% { transform: scale(1.1); }
+        }
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fade-in-up 1.2s cubic-bezier(0.2, 1, 0.3, 1) forwards;
+        }
+    </style>
+</body></html>
